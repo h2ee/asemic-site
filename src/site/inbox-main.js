@@ -328,7 +328,7 @@ function start() {
     // 버튼 층
     btns.forEach((b, n) => {
         const img = b.querySelector('img');
-        const key = img?.getAttribute('src')?.match(/(btn-[a-z]+)\.svg/)?.[1];
+        const key = img?.getAttribute('src')?.match(/(btn-[a-z]+)[^/]*\.svg/)?.[1]; // 빌드 해시 포함
         if (!img || !BTN_SVG[key]) return;
         const tmp = document.createElement('div');
         tmp.innerHTML = BTN_SVG[key];
