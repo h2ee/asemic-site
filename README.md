@@ -16,5 +16,6 @@ npm run build    # dist/
 - 수신자 넷과 공통 로직: `src/js/`
 - WebGL2가 필요하다. 데스크톱 Chrome 기준.
 - `main`에 올리면 GitHub Actions가 빌드해 Pages에 배포한다(`.github/workflows/pages.yml`).
+- 작품 개발은 별도 저장소에서 하고, 사이트 부분을 주기적으로 이곳에 옮겨 온다. 이곳만 직접 고치면 다음 통합 때 덮인다.
 
 © 김동희 (Kim Dong Hee)
