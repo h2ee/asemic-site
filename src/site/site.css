@@ -1,0 +1,181 @@
+/* 사이트 공통 */
+@font-face {
+    font-family: 'Ubuntu';
+    src: url('/fonts/Ubuntu-Light.ttf') format('truetype');
+    font-weight: 300;
+}
+
+:root {
+    /* UI */
+    --ui-bg: #fff;
+    --ui-line: 1px solid #000;
+    --ui-ink: #111;
+    --bg-top: #fbfcfe;
+    --bg-bottom: #dfeaf9;
+    --ink: #13456d; /* 잉크 색 */
+    --head: #0c0d0f;
+    --label: #4b84d6;
+    --body: #24508f;
+    --line: #3d64a6;
+    --faint: #8fb0dc;
+    --sans: -apple-system, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif;
+    --mono: 'Inconsolata', ui-monospace, monospace;
+    --pad: 8vw;
+}
+html {
+    scroll-behavior: smooth;
+}
+html,
+body {
+    margin: 0;
+    color: var(--body);
+    background: linear-gradient(to bottom, var(--bg-top) 35%, var(--bg-bottom)) fixed;
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    word-break: keep-all;
+}
+/* 섹션 이미지 */
+:where(section, footer) img {
+    max-width: 100%;
+    display: block;
+}
+figure {
+    margin: 0;
+}
+h2 {
+    color: var(--head);
+    margin: 0.2em 0;
+}
+h2 {
+    font-family: 'Ubuntu', var(--sans);
+    font-weight: 300;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+}
+h2 {
+    font-size: clamp(26px, 3.2vw, 52px);
+}
+b {
+    font-weight: 650;
+}
+a {
+    color: inherit;
+}
+:where(section, footer) .en {
+    display: block;
+    margin-top: 0.35em;
+    font-size: max(16px, 0.9em);
+    color: var(--faint);
+    word-break: normal;
+}
+:where(section, footer) .label {
+    margin: 2.2em 0 0.2em;
+    color: var(--label);
+    font-weight: 600;
+    font-size: 16px;
+}
+.center {
+    text-align: center;
+}
+
+/* 첫 화면 제목 */
+@keyframes cue {
+    50% {
+        transform: translateY(6px);
+    }
+}
+
+/* 목표 */
+blockquote {
+    margin: 2em 0 0;
+    color: var(--head);
+    font-size: clamp(20px, 2vw, 32px);
+    font-weight: 600;
+    line-height: 1.4;
+}
+blockquote .en {
+    font-weight: 400;
+    font-size: max(16px, 0.55em);
+}
+
+/* 한글 데이터 */
+@keyframes sc-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+}
+
+/* 수신자 */
+.rcv-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+.rcv-canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    pointer-events: none;
+}
+.rcv-rect {
+    position: absolute;
+    left: calc(var(--pad) + min(30vw, 440px) + 5vw);
+    right: var(--pad);
+    top: 16vh;
+    bottom: 16vh;
+}
+
+/* 좁은 화면 */
+@media (max-width: 860px) {
+    :root {
+        --pad: 6vw;
+    }
+    .rcv-rect {
+        left: var(--pad);
+        top: 56vh;
+        bottom: 4vh;
+    }
+}
+
+/* 스파이크용 임시 패널 */
+#xch-dev {
+    position: fixed;
+    right: 1.5vw;
+    bottom: 2vh;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+    font: 16px 'Inconsolata', ui-monospace, monospace;
+    background: var(--ui-bg);
+    border: var(--ui-line);
+    color: var(--ui-ink);
+}
+#xch-dev[hidden] {
+    display: none;
+}
+#xch-dev .row {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+#xch-dev button {
+    font: inherit;
+    padding: 3px 7px;
+    border: var(--ui-line);
+    border-radius: 0;
+    background: var(--ui-bg);
+    color: var(--ui-ink);
+    cursor: pointer;
+}
+#xch-dev button.on {
+    background: #000;
+    color: #fff;
+}

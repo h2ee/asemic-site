@@ -1,0 +1,283 @@
+/* 수신자 프로필 */
+@keyframes nudge {
+    0%,
+    82%,
+    100% {
+        transform: none;
+    }
+    86% {
+        transform: rotate(-8deg);
+    }
+    92% {
+        transform: rotate(7deg);
+    }
+}
+
+/* 편지 */
+@keyframes letter-in {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 6vh) rotate(-3deg) scale(0.96);
+    }
+}
+
+/* 편지지 위 쓰기 */
+#xch-ui.paper {
+    --bubble-left: var(--paper-x);
+    --bubble-w: var(--paper-w);
+    --screen-h: calc(var(--paper-y) + var(--paper-h));
+    --pill: 1;
+}
+#xch-ui.paper #bubble,
+#xch-ui.paper #bubble-box {
+    display: none;
+}
+#xch-ui.paper #glyph-rect {
+    left: calc(var(--paper-x) + 3vw);
+    top: calc(var(--paper-y) + 8vh);
+    width: calc(var(--paper-w) - 6vw);
+    height: calc(var(--paper-h) - 15vh);
+}
+#xch-ui.paper #glyph-window {
+    height: 100vh;
+    clip-path: inset(
+        calc(var(--paper-y) + 6vh) calc(100vw - var(--paper-x) - var(--paper-w))
+            calc(100vh - var(--paper-y) - var(--paper-h)) var(--paper-x)
+    );
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+#xch-ui.paper #hint {
+    top: calc(var(--paper-y) + var(--paper-h) / 2);
+}
+
+/* 2D 진입 */
+.sec-inbox {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background: #fbfbfb;
+}
+.sec-inbox [hidden] {
+    display: none !important;
+}
+/* 떠다니는 비행기 */
+@keyframes drift {
+    0%,
+    100% {
+        transform: translate(0, 0) rotate(-20deg);
+    }
+    50% {
+        transform: translate(34px, -26px) rotate(-8deg);
+    }
+}
+
+/* 선 창 */
+.sec-inbox .screen {
+    position: absolute;
+    left: 4.3%;
+    top: 7.3%;
+    width: 67.7%;
+    height: 69%;
+    border: 1px solid #000;
+    background: #fff;
+}
+.sec-inbox .inbox-stage {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    clip-path: inset(7.3% 28.3% 23.7% 4.3%);
+}
+.sec-inbox .inbox-stage .rcv-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+@media (max-width: 760px) {
+    .sec-inbox .screen {
+        left: 5%;
+        width: 90%;
+        top: 5%;
+        height: 60%;
+    }
+    .sec-inbox .inbox-stage {
+        clip-path: inset(5% 5% 35% 5%);
+    }
+}
+
+/* 채팅창 */
+.sec-inbox .screen.chat {
+    --chat-av: 116px; /* 프로필 지름 */
+    --chat-full: calc((69vh - 128px) * 0.66); /* 최대 높이 */
+    display: flex;
+    flex-direction: column;
+    font: 16px/1.4 var(--sans);
+    color: #111;
+}
+.chat-head,
+.chat-foot {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    height: 48px;
+    box-sizing: border-box;
+}
+.chat-head {
+    border-bottom: 1px solid #000;
+}
+.chat-foot {
+    border-top: 1px solid #000;
+    color: #777;
+    font-family: var(--mono);
+}
+.chat-foot .en-i {
+    color: #999;
+}
+.chat-title {
+    font-family: var(--mono);
+}
+.chat-who .icon,
+.chat-av .icon {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    margin-left: 8px;
+    vertical-align: middle;
+    background: #111;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+}
+.chat-log {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 14px;
+    padding: 16px 18px;
+    overflow: hidden;
+}
+.chat-row {
+    flex: none; /* 크기 유지 */
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    animation: chat-in 0.35s ease-out both;
+}
+@keyframes chat-in {
+    from {
+        opacity: 0;
+    }
+}
+.chat-row.out {
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+.chat-body {
+    flex: 0 1 83.3%; /* 가로 폭 */
+    min-width: 0;
+    container-type: inline-size;
+}
+.chat-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.chat-body.reserve {
+    min-height: calc(var(--chat-full) + 24px);
+}
+.chat-av {
+    flex: none;
+    width: var(--chat-av); /* 아바타 크기 */
+    height: var(--chat-av);
+    border: 1px solid #000;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+.chat-av .icon {
+    width: 68px;
+    height: 68px;
+    margin: 0;
+}
+.chat-name {
+    display: block;
+    margin: 0 0 4px 2px;
+    font: 13px var(--mono);
+    color: #777;
+}
+.chat-bubble {
+    flex: none;
+    box-sizing: border-box;
+    border: 1px solid #000;
+    border-radius: 14px 14px 14px 0; /* 모서리 */
+    background: #fff;
+    overflow: hidden;
+    height: var(--chat-av); /* 기본 높이 */
+    width: calc(var(--chat-av) * 1.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.chat-bubble.grow {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    /* 높이 전환 */
+    transition:
+        height 0.5s cubic-bezier(0.25, 1, 0.4, 1),
+        width 0.3s ease-out;
+}
+.chat-slot {
+    flex: none;
+    width: 100cqw; /* 캔버스 크기 */
+    height: var(--chat-full);
+}
+.chat-slot canvas.baked {
+    object-fit: fill;
+}
+.chat-slot canvas,
+.chat-slot img {
+    /* 경계 맞춤 */
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.chat-typing {
+    display: flex;
+    gap: 10px;
+}
+.chat-typing i {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #000;
+    animation: typing 1s infinite;
+}
+.chat-typing i:nth-child(2) {
+    animation-delay: 0.15s;
+}
+.chat-typing i:nth-child(3) {
+    animation-delay: 0.3s;
+}
+@keyframes typing {
+    0%,
+    60%,
+    100% {
+        opacity: 0.25;
+    }
+    30% {
+        opacity: 1;
+    }
+}
+
+/* 말풍선 캔버스 */
+.sec-inbox .row-stage {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}

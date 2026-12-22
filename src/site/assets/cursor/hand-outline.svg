@@ -1,0 +1,4 @@
+<svg width="164.32" height="160.32" viewBox="-4.16 -4.16 164.32 160.32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- hand.svg + 흰 테두리(바깥 4.16 = 가로 30px 에서 0.8px) — cursor.js 가 drop-shadow 8개를 겹치던 걸 대신한다(2026-12-21) -->
+<path d="M78 39H156V152H39V132H0V93H39V0H78V39Z" fill="#000" stroke="#fff" stroke-width="8.32" stroke-linejoin="miter" paint-order="stroke"/>
+</svg>

@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>DESIGN — Asemic Exchange</title>
+        <meta
+            name="description"
+            content="Asemic Exchange: Communication for its own sake. 한글을 아세믹 형태로 바꿔 비인간 수신자와 주고받는 소통."
+        />
+        <!-- 공개 웹사이트 -->
+        <link rel="stylesheet" href="./site.css" />
+        <link rel="stylesheet" href="./web.css" />
+    </head>
+    <body>
+        <main class="w">
+            <!-- 헤더 -->
+            <header class="w-head">
+                <a
+                    class="a"
+                    style="--x: 124; --y: 17; --w: 41; --h: 37"
+                    href="./"
+                    aria-label="Asemic Exchange — 처음으로"
+                    ><img src="./assets/web/exchange-lg.svg" alt=""
+                /></a>
+                <nav class="w-nav" aria-label="페이지">
+                    <a class="a cx mono" style="--x: 1289.5; --y: 20; --fs: 24" href="./concept.html">CONCEPT</a>
+                    <a
+                        class="a cx mono on"
+                        style="--x: 1475.5; --y: 20; --fs: 24"
+                        href="./design.html"
+                        aria-current="page"
+                        >DESIGN</a
+                    >
+                    <a class="a cx mono" style="--x: 1689.5; --y: 20; --fs: 24" href="./interaction.html"
+                        >INTERACTION</a
+                    >
+                </nav>
+            </header>
+
+            <!-- 한글 데이터 -->
+            <section id="d-data" class="w-sec w-page w-split" style="--sh: 1098; --col: 367">
+                <h2 class="a rx mono sb ink lh115" style="--x: 335; --y: 25; --fs: 32">HANGUL<br />TO<br />DATA</h2>
+                <p class="a kr t08" style="--x: 399; --y: 21; --w: 1140; --fs: 20">
+                    아세믹 한글은 글의 형식을 유지하기 위해 자·모 조합 구조, 단어 구분, 띄어쓰기, 자간·행간·크기 조절
+                    등의 요소를 지킨다.
+                </p>
+                <div class="w-hline a" style="--x: 367; --y: 72; --w: 1518"></div>
+                <div class="w-hline a" style="--x: 367; --y: 676; --w: 1518"></div>
+
+                <!-- 큰 한글 -->
+                <div class="w-han a" data-own-cursor style="--x: 367; --y: 72; --w: 1518; --h: 604">
+                    <svg class="w-han-defs" width="0" height="0" aria-hidden="true">
+                        <defs>
+                            <pattern
+                                id="hatch-cho"
+                                patternUnits="userSpaceOnUse"
+                                width="5.775"
+                                height="5.775"
+                                patternTransform="rotate(45)"
+                            >
+                                <rect width="5.775" height="5.775" fill="#fff" />
+                                <line x1="0" y1="0" x2="0" y2="5.775" stroke="#ffea00" stroke-width="0.5" />
+                            </pattern>
+                            <pattern
+                                id="hatch-jung"
+                                patternUnits="userSpaceOnUse"
+                                width="5.775"
+                                height="5.775"
+                                patternTransform="rotate(45)"
+                            >
+                                <rect width="5.775" height="5.775" fill="#fff" />
+                                <line x1="0" y1="0" x2="0" y2="5.775" stroke="#3493ff" stroke-width="0.5" />
+                            </pattern>
+                            <pattern
+                                id="hatch-jong"
+                                patternUnits="userSpaceOnUse"
+                                width="5.775"
+                                height="5.775"
+                                patternTransform="rotate(45)"
+                            >
+                                <rect width="5.775" height="5.775" fill="#fff" />
+                                <line x1="0" y1="0" x2="0" y2="5.775" stroke="#ff001e" stroke-width="0.5" />
+                            </pattern>
+                        </defs>
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="cho"
+                        data-val="1.0, 0.5, 0.33"
+                        style="--x: 106; --y: 128; --w: 209.57; --h: 222.656"
+                        viewBox="0 0 209.57 222.656"
+                        aria-label="ㅎ"
+                    >
+                        <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M104.883 88.4766C121.68 88.4766 136.589 91.276 149.609 96.875C162.76 102.474 172.982 110.417 180.273 120.703C187.565 130.859 191.211 142.643 191.211 156.055C191.211 169.206 187.565 180.794 180.273 190.82C172.982 200.846 162.76 208.659 149.609 214.258C136.589 219.857 121.68 222.656 104.883 222.656C88.0859 222.656 73.0469 219.857 59.7656 214.258C46.6146 208.659 36.3932 200.846 29.1016 190.82C21.9401 180.794 18.3594 169.206 18.3594 156.055C18.3594 142.643 21.9401 130.859 29.1016 120.703C36.3932 110.417 46.6146 102.474 59.7656 96.875C73.0469 91.276 88.0859 88.4766 104.883 88.4766ZM104.883 122.07C96.1589 122.07 88.3464 123.372 81.4453 125.977C74.6745 128.581 69.4661 132.552 65.8203 137.891C62.1745 143.099 60.3516 149.154 60.3516 156.055C60.3516 162.956 62.1745 168.945 65.8203 174.023C69.4661 178.971 74.6745 182.747 81.4453 185.352C88.3464 187.956 96.1589 189.258 104.883 189.258C113.867 189.258 121.745 187.956 128.516 185.352C135.286 182.747 140.56 178.971 144.336 174.023C148.112 168.945 150 162.956 150 156.055C150 149.154 148.112 143.099 144.336 137.891C140.56 132.552 135.286 128.581 128.516 125.977C121.745 123.372 113.867 122.07 104.883 122.07Z"
+                        />
+                        <path d="M126.758 39.2578H209.57V73.8281H0V39.2578H83.2031V0H126.758V39.2578Z" />
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="jung"
+                        data-val="850, 1400, 2550"
+                        data-yang="양성"
+                        data-mono="단모음"
+                        style="--x: 341; --y: 128; --w: 92.7734; --h: 263.867"
+                        viewBox="0 0 92.7734 263.867"
+                        aria-label="ㅏ"
+                    >
+                        <path d="M43.3594 110.938H92.7734V146.68H43.3594V263.867H0V0H43.3594V110.938Z" />
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="jong"
+                        data-val="0.25, 0.75, 0.0"
+                        style="--x: 158; --y: 371; --w: 240.039; --h: 102.93"
+                        viewBox="0 0 240.039 102.93"
+                        aria-label="ㄴ"
+                    >
+                        <path d="M43.1641 67.3828H240.039V102.93H0V0H43.1641V67.3828Z" />
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="cho"
+                        data-val="0.75, 0.0, 0.33"
+                        style="--x: 626; --y: 142; --w: 243.359; --h: 122.656"
+                        viewBox="0 0 243.359 122.656"
+                        aria-label="ㄱ"
+                    >
+                        <path
+                            d="M243.359 23.6328C243.359 41.4714 242.839 57.8125 241.797 72.6562C240.755 87.5 238.151 104.167 233.984 122.656L191.016 118.555C194.922 100.326 197.396 84.3099 198.438 70.5078C199.257 59.6556 199.754 47.6764 199.929 34.5703H0V0H243.359V23.6328Z"
+                        />
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="jung"
+                        data-val="280, 1100, 2400"
+                        data-yang="음성"
+                        data-mono="단모음"
+                        style="--x: 586; --y: 255; --w: 322.656; --h: 34.1797"
+                        viewBox="0 0 322.656 34.1797"
+                        aria-label="ㅡ"
+                    >
+                        <path d="M322.656 34.1797H0V0H322.656V34.1797Z" />
+                    </svg>
+                    <svg
+                        class="w-ph a"
+                        data-role="jong"
+                        data-val="0.25, 1.0, 0.0"
+                        style="--x: 623; --y: 318; --w: 254.883; --h: 159.766"
+                        viewBox="0 0 254.883 159.766"
+                        aria-label="ㄹ"
+                    >
+                        <path
+                            d="M245.508 95.3125H43.75V125.781H254.883V159.766H0.195312V62.5H202.539V33.7891H0V0H245.508V95.3125Z"
+                        />
+                    </svg>
+                </div>
+
+                <p class="w-frame-tag a" style="--x: 399; --y: 716; --w: 125; --h: 35">Consonant</p>
+                <p class="w-frame-tag a" style="--x: 819; --y: 716; --w: 77; --h: 35">vowel</p>
+                <p class="w-frame-tag a" style="--x: 1240; --y: 716; --w: 305; --h: 35">Structure - per Syllable</p>
+                <p class="a kr t08" style="--x: 399; --y: 814; --w: 387; --fs: 20">
+                    조음 방법·조음 위치에 따른 0~1 범위의 3가지 값 부여
+                </p>
+                <p class="a kr t08" style="--x: 819; --y: 814; --w: 388; --fs: 20">
+                    포먼트 값 (Hz, 발음 시 주파수) 3가지 값 부여
+                </p>
+                <p class="a kr t08" style="--x: 1240; --y: 814; --w: 527; --fs: 20">
+                    한글이 초성 + 중성 + (종성)이 하나의 음절을 이루는 모아쓰기의 형태를 취하는 것과 마찬가지로 아세믹
+                    한글도 하나의 음절이 하나의 형태를 이룬다.
+                </p>
+            </section>
+
+            <!-- 다이어그램 -->
+            <section id="d-diagram" class="w-sec w-page w-split" style="--sh: 827; --col: 367">
+                <div class="w-hline a" style="--x: 0; --y: 0; --w: 1885"></div>
+                <h2 class="a rx mono sb ink lh115" style="--x: 335; --y: 25; --fs: 32">
+                    DATA<br />TO<br />ASEMIC<br />HANGUL
+                </h2>
+                <p class="a kr t1 lh15" style="--x: 399; --y: 25; --w: 1368; --fs: 20">
+                    균사체·신호등·소라고둥·민들레 네 비인간 수신자는 각자의 상징을 토대로 만들어진 규칙에 따른 글자체를
+                    가진다. 모든 아세믹 한글 글자체는 자음이 색상, 모음이 형태를 결정하는데, 실제로 음운들이 소리를
+                    만드는 방식과 글자의 생김새가 결정되는 방식에 비슷한 지점이 있도록 의도하였다.
+                </p>
+                <div class="w-hline a" style="--x: 367; --y: 110; --w: 1518"></div>
+
+                <p class="w-label a" style="--x: 428; --y: 220"><img src="./assets/web/dot.svg" alt="" />Diagram</p>
+                <img class="a" style="--x: 733; --y: 283; --w: 352; --h: 64" src="./assets/web/arc-send.svg" alt="" />
+                <img
+                    class="a"
+                    style="--x: 733; --y: 379; --w: 352; --h: 64; transform: rotate(180deg)"
+                    src="./assets/web/arc-respond.svg"
+                    alt=""
+                />
+                <img class="a" style="--x: 782; --y: 260; --w: 41; --h: 38" src="./assets/web/plane-send.svg" alt="" />
+                <p class="a w-tiny" style="--x: 812; --y: 299; --fs: 14">SEND</p>
+                <p class="a w-tiny" style="--x: 943; --y: 405; --fs: 14">RESPOND</p>
+                <div class="a" style="--x: 981.35; --y: 413.85; --w: 55.307; --h: 55.307">
+                    <img class="w-plane-r" src="./assets/web/plane-respond.svg" alt="" />
+                </div>
+                <div class="w-box a" style="--x: 468; --y: 311; --w: 265; --h: 94"></div>
+                <img class="a" style="--x: 490; --y: 339; --w: 38; --h: 38" src="./assets/web/me.svg" alt="" />
+                <p class="a mono ink2 lh132" style="--x: 549; --y: 345; --fs: 20"><b class="sb">ME </b>| Audience</p>
+                <p class="a cx mono sb ink2 lh132" style="--x: 911; --y: 344; --fs: 24">Asemic Hangul</p>
+                <div class="w-box a" style="--x: 1085; --y: 311; --w: 682; --h: 94"></div>
+                <p class="a mono pre ink2 lh132" style="--x: 1117; --y: 345; --fs: 20">
+                    <b class="sb">OPPONENT </b>| Non Human Receivers
+                </p>
+                <img
+                    class="a w-ico58"
+                    style="--x: 1524; --y: 330; --w: 58; --h: 58"
+                    src="./assets/web/icon-mycelium.svg"
+                    alt=""
+                />
+                <img
+                    class="a w-ico58"
+                    style="--x: 1579; --y: 330; --w: 58; --h: 58"
+                    src="./assets/web/icon-signal.svg"
+                    alt=""
+                />
+                <img
+                    class="a w-ico58"
+                    style="--x: 1634; --y: 330; --w: 58; --h: 58"
+                    src="./assets/web/icon-sora.svg"
+                    alt=""
+                />
+                <img
+                    class="a w-ico58"
+                    style="--x: 1689; --y: 330; --w: 58; --h: 58"
+                    src="./assets/web/icon-dandelion.svg"
+                    alt=""
+                />
+                <!-- prettier-ignore -->
+                <ul class="w-legend2 a mono" style="--x: 1233; --y: 486">
+                    <!-- 한 줄 유지 -->
+                    <li><img src="./assets/web/icon-mycelium.svg" alt="" /><b>MYCELIUM</b>|  Language (mycelium network)</li>
+                    <li><img src="./assets/web/icon-signal.svg" alt="" /><b>TRAFFIC LIGHT</b>|  Light, Man-made, Society</li>
+                    <li><img src="./assets/web/icon-sora.svg" alt="" /><b>CONCH</b>|  Sea (waves sound)</li>
+                    <li><img src="./assets/web/icon-dandelion.svg" alt="" /><b>DANDELION</b>|  Plant, Wind</li>
+                </ul>
+            </section>
+
+            <!-- 수신자 -->
+            <section id="receivers" class="w-sec w-page w-rcv w-rcv2" style="--sh: 1294; --pb: 72">
+                <div class="w-hline a" style="--x: 0; --y: 0; --w: 1885"></div>
+                <img class="a" style="--x: 259; --y: 103; --w: 26; --h: 26" src="./assets/web/phone.svg" alt="" />
+                <!-- 글꼴 -->
+                <h2 class="a mono sb ink" style="--x: 297; --y: 93; --fs: 32; line-height: 1.4">RECEIVERS</h2>
+
+                <div class="w-rcv-title a" style="--x: 259; --y: 193">
+                    <b class="mono" data-rcv-title>MYCELIUM</b><span class="mono" data-rcv-no>Receiver 1</span>
+                </div>
+                <div class="w-rcv-tabs a" style="--x: 1379; --y: 166" role="tablist">
+                    <button type="button" role="tab" data-tab="mycelium" aria-label="Mycelium">
+                        <img src="./assets/web/icon-mycelium.svg" alt="" />
+                    </button>
+                    <button type="button" role="tab" data-tab="signal" aria-label="Traffic Light">
+                        <img src="./assets/web/icon-signal.svg" alt="" />
+                    </button>
+                    <button type="button" role="tab" data-tab="sora" aria-label="Conch">
+                        <img src="./assets/web/icon-sora.svg" alt="" />
+                    </button>
+                    <button type="button" role="tab" data-tab="dandelion" aria-label="Dandelion">
+                        <img src="./assets/web/icon-dandelion.svg" alt="" />
+                    </button>
+                </div>
+                <p class="w-label sb a" style="--x: 259; --y: 304"><img src="./assets/web/dot.svg" alt="" />Method</p>
+                <p class="a mono low" style="--x: 259; --y: 333; --fs: 24" data-rcv-method>mycelium network</p>
+                <div class="w-hline a" style="--x: 0; --y: 399; --w: 1885"></div>
+                <div class="w-rcv-current a" style="--x: 0; --y: 423; --w: 1885"></div>
+                <div class="w-hline a" style="--x: 0; --y: 573; --w: 1885"></div>
+                <!-- 설명 글자 -->
+
+                <!-- 라이브 글자 -->
+                <!-- 글자 자리 -->
+                <div class="w-rcv-view a" style="--x: 0; --y: 573; --w: 1885; --h: 793">
+                    <!-- 무대 -->
+                    <div class="rcv-stage">
+                        <canvas class="rcv-canvas"></canvas>
+                        <div class="w-rcv-tags" aria-hidden="true"></div>
+                    </div>
+                    <div class="rcv-rect a" style="--x: 0; --y: 97; --w: 1885; --h: 560" aria-hidden="true"></div>
+                </div>
+                <!-- KEY -->
+                <p class="w-label sb a" style="--x: 1379; --y: 592"><img src="./assets/web/dot.svg" alt="" />Key</p>
+                <dl class="w-key a" style="--x: 1379; --y: 621" data-rcv-key></dl>
+                <div class="w-pager a cx" style="--x: 923.5; --y: 1270" data-rcv-pager></div>
+                <!-- 소리 버튼 -->
+                <button type="button" class="w-vol a" style="--x: 1307; --y: 674; --w: 40; --h: 40" aria-pressed="false" aria-label="소리 켜기"></button>
+                <!-- 입력 스크롤바 -->
+                <div class="w-tscroll a cx" style="--x: 923.5; --y: 1270" data-rcv-scroll hidden><i></i></div>
+
+                <!-- MODE -->
+                <p class="w-label sb a" style="--x: 259; --y: 592"><img src="./assets/web/dot.svg" alt="" />Mode</p>
+                <div class="w-mode a" style="--x: 259; --y: 621; --w: 140; --h: 29" role="group" aria-label="Mode">
+                    <button type="button" class="mono sb" data-mode="loop" aria-pressed="true">LOOP</button>
+                    <button type="button" class="mono sb" data-mode="input" aria-pressed="false">INPUT</button>
+                </div>
+                <input
+                    type="text"
+                    class="w-try-in a"
+                    style="--x: 425; --y: 621; --w: 362; --h: 29"
+                    maxlength="40"
+                    spellcheck="false"
+                    autocomplete="off"
+                    placeholder="한글을 입력해보세요"
+                    aria-label="쓸 문장"
+                    data-try-in
+                    hidden
+                />
+                <!-- 입력 지우기 -->
+                <button type="button" class="w-try-x a" style="--x: 764.82; --y: 628.82; --w: 10.35; --h: 10.35" aria-label="입력 지우기" data-try-x hidden><img src="./assets/web/input-clear.svg" alt="" /></button>
+                <label class="w-try-k a" style="--x: 819; --y: 615; --w: 248; --h: 40" data-try-k hidden
+                    ><span>크기</span><output data-knob-out="size">x 1.00</output
+                    ><input type="range" min="0" max="1" step="0.001" value="0.5" data-knob="size"
+                /></label>
+                <!-- 자간 -->
+                <label class="w-try-k a" style="--x: 1099; --y: 615; --w: 248; --h: 40" data-try-k hidden
+                    ><span>자간</span><output data-knob-out="spacing">x 1.00</output
+                    ><input type="range" min="0" max="1" step="0.001" value="0.5" data-knob="spacing"
+                /></label>
+
+                <div class="w-rcv-list" hidden>
+                    <article
+                        class="w-rcv-item"
+                        data-receiver="mycelium"
+                        data-title="MYCELIUM"
+                        data-method="mycelium network"
+                    >
+                        <!-- 그림 전환 -->
+                        <figure class="w-fig w-fig-flip">
+                            <img
+                                style="left: 2.7%; top: 2.5%; width: 88.4%; height: 88.7%"
+                                class="cover w-flip-a"
+                                src="./assets/web/myc-method-l.png"
+                                alt="음악을 듣는 버섯들 — 균사체 네트워크"
+                            />
+                            <img
+                                class="cover w-flip-b"
+                                style="inset: 0; width: 100%; height: 100%"
+                                src="./assets/web/myc-method-r.png"
+                                alt="모음 포먼트 궤도 도식"
+                            />
+                        </figure>
+                        <p class="kr t1 lh15">
+                            균사체 네트워크를 통해 식물, 특히 버섯들이 언어같은 전기적 신호를 주고받는다는 점에서
+                            균사체를 수신자로 선정하였다. 위험 신호를 주고받는 균사체 네트워크처럼 이전 음절에 닿도록
+                            뻗어지는 선을 더하였는데, 이는 강한 소리가 나는 자음에서 발생한다. 형태가 궤적을 따라
+                            자라나도록 하고 표면에 자잘한 노이즈를 추가하여 균류 이미지를 표현하였다. 모음의 f1·f2·f3
+                            주파수는 각 행성 궤도를 형성하는데 이는 발음할 때 여러 주파수가 하나로 합성되어 하나의
+                            소리를 만드는 것과 같은 원리이다.
+                        </p>
+                        <figure class="w-fig w-fig-r">
+                            <img
+                                class="cover"
+                                style="inset: 0; width: 100%; height: 100%"
+                                src="./assets/web/myc-method-r.png"
+                                alt="모음 포먼트 궤도 도식"
+                            />
+                        </figure>
+                        <dl class="w-key">
+                            <dt>초성</dt>
+                            <dd>color</dd>
+                            <dt>중성</dt>
+                            <dd>form</dd>
+                            <dt>종성</dt>
+                            <dd>last position</dd>
+                        </dl>
+                    </article>
+                    <article class="w-rcv-item" data-receiver="sora" data-title="CONCH" data-method="chladni's figures">
+                        <figure class="w-fig">
+                            <img
+                                style="left: 0; top: -0.13%; width: 247.71%; height: 100.25%"
+                                src="./assets/web/sora-method.png"
+                                alt="클라드니 도형"
+                            />
+                        </figure>
+                        <p class="kr t1 lh15">
+                            소라고둥에 귀를 대면 들리는 파도소리를 모티브로 수신자를 설정하였으며, 이에 따라 소리를
+                            시각화하는 방법인 클라드니 도형을 형태 생성 방법으로 삼았다 파도가 연상되도록 클라드니
+                            도형이 변화하듯이 단어 단위로 음절 변화에 따라 형태가 연속적으로 변하게 하였다. 고둥의
+                            나선형 껍데기 느낌을 위해 구형 공간 안에서 클라드니 도형을 만들고 공간에 나선형 변형을
+                            더하였다.
+                        </p>
+                        <dl class="w-key">
+                            <dt>초성</dt>
+                            <dd>color</dd>
+                            <dt>중성</dt>
+                            <dd>form</dd>
+                            <dt>종성</dt>
+                            <dd>spiral distortion</dd>
+                        </dl>
+                    </article>
+                    <article
+                        class="w-rcv-item"
+                        data-receiver="signal"
+                        data-title="TRAFFIC LIGHT"
+                        data-method="cellular automata"
+                    >
+                        <figure class="w-fig">
+                            <img
+                                style="left: -0.42%; top: -0.7%; width: 100.84%; height: 101.4%"
+                                src="./assets/web/signal-method.jpg"
+                                alt="셀룰러 오토마타 격자"
+                            />
+                        </figure>
+                        <p class="kr t1 lh15">
+                            사회와 규칙을 표상하는 신호등 글자는 규칙에 따라 격자 칸들이 상호작용하며 형상을 만드는
+                            <span class="w-latin">CA</span>를 활용하여 만들었다. 단어는 하나의 격자가 된다.
+                            <span class="w-latin">CA</span> 규칙은 자모 배치 6가지 구조를 토대로 신호등의 3가지 상태
+                            (빨강 → 노랑 → 초록)를 발음 순서 (초성 → 중성 → 종성)에 대응하여 설계했다. 격자 칸은
+                            신호등의 픽토그램이 걷는 애니메이션처럼 연출하였고, 격자 자체도 켜짐(<span class="w-latin"
+                                >freeze</span
+                            >)-점멸(<span class="w-latin">animate</span>)-꺼짐(<span class="w-latin">ascii</span>)
+                            상태를 순환한다.
+                        </p>
+                        <dl class="w-key">
+                            <dt>음운 배치</dt>
+                            <dd>form</dd>
+                            <dt>음운 관계</dt>
+                            <dd>movement</dd>
+                            <dt>자음</dt>
+                            <dd>color</dd>
+                        </dl>
+                    </article>
+                    <article class="w-rcv-item" data-receiver="dandelion" data-title="DANDELION" data-method="turtle">
+                        <figure class="w-fig">
+                            <img
+                                class="cover"
+                                style="left: 21.1%; top: 0.35%; width: 57.4%; height: 99.3%"
+                                src="./assets/web/dandelion-method.png"
+                                alt="터틀 그래픽 경로"
+                            />
+                        </figure>
+                        <p class="kr t1 lh15">
+                            홀씨가 바람에 이동하는 것을 모티브로, 경로에 맞춰 이동하고 흔들리는 요소들이 주를 이룬다.
+                            직선적인 이동 규칙에 곡선 변형을 주어 바람·잎의 느낌을 더했다. 화면 전체에는 분산되는 홀씨의
+                            느낌을 내려고 파티클 형태의 요소들을 사용하였다. 종성 받침 유무에 따라 꽃 그래픽이 나타나며
+                            파열·파찰음 등 강한 받침에는 터뜨리는 듯한 그래픽을 더했다.
+                        </p>
+                        <dl class="w-key">
+                            <dt>초성</dt>
+                            <dd>color</dd>
+                            <dt>중성</dt>
+                            <dd>form</dd>
+                            <dt>종성</dt>
+                            <dd>flower</dd>
+                        </dl>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 푸터 -->
+            <!-- 푸터 -->
+            <footer id="credits" class="w-foot">
+                <p class="w-foot-c mono">
+                    <img class="w-foot-cr" src="./assets/web/footer-copyright.svg" alt="©" /> 2026
+                    <img src="./assets/web/footer-swap.svg" alt="" />
+                </p>
+                <a class="w-foot-m mono" href="mailto:uvo7.e.e@gmail.com" aria-label="uvo7.e.e@gmail.com"
+                    ><span style="letter-spacing: 0.02em">uvo</span><span style="letter-spacing: -0.18em">7</span
+                    ><span style="letter-spacing: -0.06em">.</span><span style="letter-spacing: -0.07em">e.</span
+                    ><span style="letter-spacing: 0.32em">e@</span><span style="letter-spacing: 0.02em">gm</span
+                    ><span style="letter-spacing: -0.05em">a</span><span style="letter-spacing: -0.13em">i</span
+                    ><span style="letter-spacing: -0.05em">l</span><span style="letter-spacing: -0.13em">.</span
+                    ><span style="letter-spacing: 0.02em">com</span></a
+                >
+            </footer>
+        </main>
+
+        <script type="module" src="./sections.js"></script>
+        <script type="module" src="./cursor.js"></script>
+        <script type="module" src="./design-data.js"></script>
+    </body>
+</html>

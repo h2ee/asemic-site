@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Asemic Exchange — 이어짐 그 자체를 위한 소통</title>
+        <meta
+            name="description"
+            content="Asemic Exchange: Communication for its own sake. 한글을 아세믹 형태로 바꿔 비인간 수신자와 주고받는 소통."
+        />
+        <!-- 공개 웹사이트 -->
+        <link rel="stylesheet" href="./site.css" />
+        <link rel="stylesheet" href="./exchange.css" />
+        <link rel="stylesheet" href="./game.css" />
+        <link rel="stylesheet" href="./web.css" />
+    </head>
+    <body>
+        <main class="w">
+            <!-- 헤더 -->
+            <header class="w-head">
+                <a class="a" style="--x: 124; --y: 17; --w: 41; --h: 37" href="./" aria-label="Asemic Exchange — 처음으로"
+                    ><img src="./assets/web/exchange-lg.svg" alt=""
+                /></a>
+                <nav class="w-nav" aria-label="페이지">
+                    <a class="a cx mono" style="--x: 1289.5; --y: 20; --fs: 24" href="./concept.html">CONCEPT</a>
+                    <a class="a cx mono" style="--x: 1475.5; --y: 20; --fs: 24" href="./design.html">DESIGN</a>
+                    <a class="a cx mono" style="--x: 1689.5; --y: 20; --fs: 24" href="./interaction.html">INTERACTION</a>
+                </nav>
+            </header>
+
+            <section id="inbox" class="sec-inbox w-sec w-hero w-page" data-state="idle" style="--sh: 717">
+                <div class="screen chat" aria-hidden="true">
+                    <div class="chat-head">
+                        <span class="chat-title">Asemic Exchange</span>
+                        <span class="chat-who"></span>
+                    </div>
+                    <div id="chat-log" class="chat-log"></div>
+                    <div class="chat-foot">
+                        <span>수신 중 <span class="en-i">receiving</span></span>
+                    </div>
+                </div>
+                <div id="inbox-stage" class="inbox-stage" aria-hidden="true"></div>
+                <!-- 소리 버튼 -->
+                <button type="button" class="w-vol a" style="--x: 1431; --y: 15; --w: 40; --h: 40" aria-pressed="false" aria-label="소리 켜기"></button>
+                <div class="w-hero-side" aria-hidden="true">
+                    <img
+                        class="a"
+                        style="--x: 36; --y: 543; --w: 686.5; --h: 87.5"
+                        src="./assets/web/disc-top.svg"
+                        alt=""
+                    />
+                    <img
+                        class="a"
+                        style="--x: 36; --y: 601.5; --w: 686.5; --h: 43.75"
+                        src="./assets/web/disc-bottom.svg"
+                        alt=""
+                    />
+                    <img
+                        class="a"
+                        style="--x: 35.75; --y: 586; --w: 0.5; --h: 16"
+                        src="./assets/web/disc-edge.svg"
+                        alt=""
+                    />
+                    <!-- 턴테이블 -->
+                    <div class="w-tt" data-tt></div>
+                </div>
+            </section>
+            <!-- 버튼 줄 -->
+            <section id="intro" class="w-sec w-page" style="--sh: 459">
+                <div class="w-btns a" style="--x: 1099; --y: 30">
+                    <button type="button" class="w-btn" data-say="안녕" aria-label="안녕" disabled>
+                        <img style="--w: 108; --h: 108" src="./assets/web/btn-hello.svg" alt="" />
+                    </button>
+                    <button type="button" class="w-btn" data-say="밥 먹었어?" aria-label="밥 먹었어?" disabled>
+                        <img style="--w: 108; --h: 108" src="./assets/web/btn-meal.svg" alt="" />
+                    </button>
+                    <button type="button" class="w-btn" data-say="날씨 어때?" aria-label="날씨 어때?" disabled>
+                        <img style="--w: 108; --h: 108" src="./assets/web/btn-weather.svg" alt="" />
+                    </button>
+                </div>
+                <!-- 토글 + LED -->
+                <button type="button" class="w-tog a" style="--x: 1120; --y: 152; --w: 49.5; --h: 40.5" aria-pressed="false" aria-label="INVERSE">
+                    <img src="./assets/web/toggle.svg" alt="" />
+                </button>
+                <span class="w-led a" style="--x: 1136; --y: 201; --w: 32; --h: 32" aria-hidden="true">
+                    <img class="w-led-ring" src="./assets/web/led-ring.svg" alt="" />
+                    <img class="w-led-lamp" src="./assets/web/led-lamp.svg" alt="" />
+                </span>
+            </section>
+
+            <!-- 푸터 -->
+            <!-- 푸터 -->
+            <footer id="credits" class="w-foot">
+                <p class="w-foot-c mono"><img class="w-foot-cr" src="./assets/web/footer-copyright.svg" alt="©" /> 2026 <img src="./assets/web/footer-swap.svg" alt="" /></p>
+                <a class="w-foot-m mono" href="mailto:uvo7.e.e@gmail.com" aria-label="uvo7.e.e@gmail.com"><span style="letter-spacing:0.02em">uvo</span><span style="letter-spacing:-0.18em">7</span><span style="letter-spacing:-0.06em">.</span><span style="letter-spacing:-0.07em">e.</span><span style="letter-spacing:0.32em">e@</span><span style="letter-spacing:0.02em">gm</span><span style="letter-spacing:-0.05em">a</span><span style="letter-spacing:-0.13em">i</span><span style="letter-spacing:-0.05em">l</span><span style="letter-spacing:-0.13em">.</span><span style="letter-spacing:0.02em">com</span></a>
+            </footer>
+        </main>
+        <!-- 말풍선 레이어 -->
+        <div id="xch-ui">
+            <div id="xch-screen"></div>
+            <div id="bubble-box"></div>
+            <div id="sent-glyphs" hidden><canvas></canvas></div>
+            <div id="sent-tags" class="tags-layer" hidden><div></div></div>
+            <svg id="bubble" class="bubble-svg" aria-hidden="true"></svg>
+            <div id="hint" hidden>
+                <span class="icon"></span><span class="label">에게 하고 싶은 말을 입력해보세요</span>
+            </div>
+            <div id="caption">
+                <div class="cap-struct"></div>
+                <span class="cap-latin"></span>
+            </div>
+            <div id="latin-guide" hidden><span class="ko"></span><span class="en"></span></div>
+            <div id="notice" hidden><span class="ko"></span><span class="en"></span></div>
+            <div id="syl-tags" class="tags-layer"></div>
+            <div id="glyph-rect"></div>
+            <div id="glyph-window"><canvas id="stage-canvas"></canvas></div>
+            <textarea
+                id="user-input"
+                rows="1"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="한글 입력 / Type in Korean"
+            ></textarea>
+        </div>
+
+        <!-- 임시 패널 -->
+        <div id="xch-dev" hidden>
+            <div class="row" data-receivers></div>
+            <label>크기 <input type="range" min="0" max="1" step="0.01" value="0.5" data-knob="size" /></label>
+            <label>자간 <input type="range" min="0" max="1" step="0.01" value="0.5" data-knob="spacing" /></label>
+            <label>행간 <input type="range" min="0" max="1" step="0.01" value="0.5" data-knob="leading" /></label>
+            <div class="row">
+                <button data-btn="weather">날씨</button><button data-btn="meal">밥</button
+                ><button data-btn="hello">안녕</button>
+                <button data-btn="send">SEND</button>
+            </div>
+            <div class="row">
+                <button data-tog="bye">hi↔bye</button><button data-tog="joke">농담</button
+                ><button data-tog="question">질문</button>
+                <button id="xch-mute">소리 켬</button>
+            </div>
+        </div>
+
+
+        <script type="module" src="./inbox-main.js"></script>
+        <script type="module" src="./cursor.js"></script>
+    </body>
+</html>
